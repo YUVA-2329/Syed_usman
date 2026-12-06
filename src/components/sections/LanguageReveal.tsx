@@ -84,7 +84,7 @@ export function LanguageReveal() {
               VIEW MY WORK <ArrowUpRight size={18} weight="bold" />
             </a>
             <a 
-              href="https://github.com/YUVA-2329" 
+              href="https://github.com/syedussi100-lab" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="group flex items-center justify-center gap-2 border border-white/20 bg-black/50 backdrop-blur-md px-8 py-4 rounded-full font-mono text-sm uppercase tracking-widest font-bold hover:bg-white/10 transition-colors"

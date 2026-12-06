@@ -29,7 +29,7 @@
   backface-visibility: hidden;
   font-kerning: normal;
   text-rendering: geometricPrecision;
-  font-family: var(--font-sans);
+  font-family: var(--font-display);
   transition: color 0.8s ease, text-shadow 0.8s ease;
 }
 

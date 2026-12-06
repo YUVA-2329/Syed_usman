@@ -13,7 +13,7 @@ export function FinalSection() {
             <EyebrowBadge>08</EyebrowBadge>
           </AnimatedItem>
           <AnimatedItem>
-            <h2 className="font-sans text-[clamp(3.5rem,8vw,10rem)] font-semibold leading-[0.85] tracking-tighter text-foreground">
+            <h2 className="font-display text-[clamp(3.5rem,8vw,10rem)] font-semibold leading-[0.85] tracking-tighter text-foreground">
               COMPILING...
             </h2>
           </AnimatedItem>
@@ -26,7 +26,7 @@ export function FinalSection() {
 
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-12">
           <AnimatedSection className="flex flex-col gap-2 font-mono text-xs uppercase tracking-widest text-zinc-500">
-            <AnimatedItem><span className="text-foreground">WHO:</span> YUVA KISHORE</AnimatedItem>
+            <AnimatedItem><span className="text-foreground">WHO:</span> SYED USMAN</AnimatedItem>
             <AnimatedItem><span className="text-foreground">WHERE:</span> REVA UNIVERSITY</AnimatedItem>
             <AnimatedItem><span className="text-foreground">YEAR:</span> SECOND YEAR</AnimatedItem>
             <AnimatedItem><span className="text-foreground">WHAT:</span> COMPUTER SCIENCE</AnimatedItem>
@@ -37,27 +37,33 @@ export function FinalSection() {
             <AnimatedItem><span className="text-foreground">NEXT:</span> SOFTWARE ENGINEER</AnimatedItem>
           </AnimatedSection>
 
-          <AnimatedSection className="flex flex-col md:flex-row gap-8 md:gap-16">
+          <AnimatedSection className="flex flex-col md:flex-row flex-wrap gap-8 md:gap-12">
             <AnimatedItem>
-              <a href="https://github.com/YUVA-2329" target="_blank" rel="noopener noreferrer" className="group flex items-center gap-2 font-sans text-xl font-medium text-foreground hover:text-accent transition-colors">
+              <a href="https://github.com/syedussi100-lab" target="_blank" rel="noopener noreferrer" className="group flex items-center gap-2 font-sans text-xl font-medium text-foreground hover:text-accent transition-colors">
                 GITHUB
                 <ArrowUpRight size={18} weight="bold" className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
               </a>
             </AnimatedItem>
             <AnimatedItem>
-              <a href="https://linkedin.com/in/yuva-kishore" target="_blank" rel="noopener noreferrer" className="group flex items-center gap-2 font-sans text-xl font-medium text-foreground hover:text-accent transition-colors">
+              <a href="https://github.com/syedussi100-lab/Leetcode-Solutions" target="_blank" rel="noopener noreferrer" className="group flex items-center gap-2 font-sans text-xl font-medium text-foreground hover:text-accent transition-colors">
+                LEETCODE
+                <ArrowUpRight size={18} weight="bold" className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+              </a>
+            </AnimatedItem>
+            <AnimatedItem>
+              <a href="https://www.linkedin.com/in/syed-usman10/" target="_blank" rel="noopener noreferrer" className="group flex items-center gap-2 font-sans text-xl font-medium text-foreground hover:text-accent transition-colors">
                 LINKEDIN
                 <ArrowUpRight size={18} weight="bold" className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
               </a>
             </AnimatedItem>
             <AnimatedItem>
-              <a href="mailto:yuvakishore@example.com" className="group flex items-center gap-2 font-sans text-xl font-medium text-foreground hover:text-accent transition-colors">
+              <a href="mailto:syedusman@example.com" className="group flex items-center gap-2 font-sans text-xl font-medium text-foreground hover:text-accent transition-colors">
                 EMAIL
                 <ArrowUpRight size={18} weight="bold" className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
               </a>
             </AnimatedItem>
             <AnimatedItem>
-              <a href="/Yuva_Kishore_Resume.pdf" target="_blank" rel="noopener noreferrer" className="group flex items-center gap-2 font-sans text-xl font-medium text-foreground hover:text-accent transition-colors">
+              <a href="/Syed_Usman_Resume.pdf" target="_blank" rel="noopener noreferrer" className="group flex items-center gap-2 font-sans text-xl font-medium text-foreground hover:text-accent transition-colors">
                 RESUME
                 <ArrowUpRight size={18} weight="bold" className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
               </a>

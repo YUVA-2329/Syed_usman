@@ -11,7 +11,7 @@ const SECTIONS = [
     num: "01",
     title: "LEARN.",
     desc: "Java code forming systems.",
-    code: "class Developer {\n  String name = \"Yuva\";\n  void build() {\n    learn();\n    create();\n    ship();\n  }\n}"
+    code: "class Developer {\n  String name = \"Syed Usman\";\n  void build() {\n    learn();\n    create();\n    ship();\n  }\n}"
   },
   {
     id: "understand",

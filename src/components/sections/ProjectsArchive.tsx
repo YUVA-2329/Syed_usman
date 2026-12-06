@@ -7,21 +7,21 @@ import { AnimatedItem, AnimatedSection } from "@/components/ui/AnimatedSection";
 const projects = [
   {
     id: "01",
-    name: "UNDERGROUNDZ",
-    subtitle: "STREETWEAR MARKETPLACE",
-    description: "A premium streetwear marketplace platform.",
-    tags: ["E-commerce", "React", "Next.js", "Tailwind"],
-    github: "https://github.com/YUVA-2329/UNDERGROUNDZ",
-    demo: "https://undergroundz.vercel.app"
+    name: "INDUMIND AI",
+    subtitle: "AI ASSISTANT",
+    description: "Intelligent chatbot and AI assistant for productivity.",
+    tags: ["AI", "NLP", "React", "Next.js"],
+    github: "https://github.com/YUVA-2329/INDUMINDAI",
+    demo: "https://indumindai.vercel.app"
   },
   {
     id: "02",
-    name: "IRON MAN",
-    subtitle: "3D PORTFOLIO EXPERIMENT",
-    description: "An interactive 3D WebGL experience featuring Iron Man.",
-    tags: ["Three.js", "WebGL", "React Three Fiber", "3D"],
-    github: "https://github.com/YUVA-2329/iron-man",
-    demo: "https://iron-man-jet.vercel.app"
+    name: "CAFE VANTARA",
+    subtitle: "RESTAURANT EXPERIENCE",
+    description: "A modern digital ordering and presentation platform for cafes.",
+    tags: ["UI/UX", "Restaurant", "React", "Next.js"],
+    github: "https://github.com/YUVA-2329/cafevantara",
+    demo: "https://cafevantara.vercel.app"
   },
   {
     id: "03",
@@ -34,21 +34,21 @@ const projects = [
   },
   {
     id: "04",
-    name: "CAFE VANTARA",
-    subtitle: "RESTAURANT EXPERIENCE",
-    description: "A modern digital ordering and presentation platform for cafes.",
-    tags: ["UI/UX", "Restaurant", "React", "Next.js"],
-    github: "https://github.com/YUVA-2329/cafevantara",
-    demo: "https://cafevantara.vercel.app"
+    name: "IRON MAN",
+    subtitle: "3D PORTFOLIO EXPERIMENT",
+    description: "An interactive 3D WebGL experience featuring Iron Man.",
+    tags: ["Three.js", "WebGL", "React Three Fiber", "3D"],
+    github: "https://github.com/YUVA-2329/iron-man",
+    demo: "https://iron-man-jet.vercel.app"
   },
   {
     id: "05",
-    name: "INDUMIND AI",
-    subtitle: "AI ASSISTANT",
-    description: "Intelligent chatbot and AI assistant for productivity.",
-    tags: ["AI", "NLP", "React", "Next.js"],
-    github: "https://github.com/YUVA-2329/INDUMINDAI",
-    demo: "https://indumindai.vercel.app"
+    name: "UNDERGROUNDZ",
+    subtitle: "STREETWEAR MARKETPLACE",
+    description: "A premium streetwear marketplace platform.",
+    tags: ["E-commerce", "React", "Next.js", "Tailwind"],
+    github: "https://github.com/YUVA-2329/UNDERGROUNDZ",
+    demo: "https://undergroundz.vercel.app"
   }
 ];
 
@@ -61,7 +61,7 @@ export function ProjectsArchive() {
             <EyebrowBadge>05</EyebrowBadge>
           </AnimatedItem>
           <AnimatedItem>
-            <h2 className="font-sans text-4xl font-semibold leading-[0.98] tracking-tighter text-foreground md:text-6xl">
+            <h2 className="font-display text-4xl font-semibold leading-[0.98] tracking-tighter text-foreground md:text-6xl">
               FEATURED PROJECTS<br />
               <span className="text-accent">FROM MY WORK.</span>
             </h2>
@@ -74,7 +74,7 @@ export function ProjectsArchive() {
               <AnimatedItem>
                 <div className="flex flex-col items-start gap-4 h-full pt-4">
                   <EyebrowBadge>{p.id}</EyebrowBadge>
-                  <h3 className="font-sans text-4xl font-bold uppercase tracking-tight text-foreground md:text-6xl lg:text-7xl break-words w-full mt-2">
+                  <h3 className="font-display text-4xl font-bold uppercase tracking-tight text-foreground md:text-6xl lg:text-7xl break-words w-full mt-2">
                     {p.name}
                   </h3>
                   <div className="font-mono text-sm uppercase tracking-widest text-accent mb-2">

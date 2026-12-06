@@ -14,10 +14,10 @@ export function Footer() {
                 aria-hidden
                 className="inline-block h-2 w-2 rounded-full bg-accent shadow-[0_0_12px_rgba(212,162,47,0.9)]"
               />
-              YUVA KISHORE
+              SYED USMAN
             </div>
             <p className="max-w-[38ch] font-sans text-sm leading-relaxed text-zinc-400">
-              YUVA KISHORE <br />
+              SYED USMAN <br />
               REVA UNIVERSITY <br />
               COMPUTER SCIENCE &middot; YEAR 02
             </p>
@@ -52,7 +52,7 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col gap-2 border-t border-white/5 pt-6 font-mono text-[10px] uppercase tracking-[0.28em] text-zinc-500 md:flex-row md:items-center md:justify-between">
-          <span>&copy; 2026 YUVA KISHORE &nbsp;&middot;&nbsp; ALL RIGHTS RESERVED</span>
+          <span>&copy; 2026 SYED USMAN &nbsp;&middot;&nbsp; ALL RIGHTS RESERVED</span>
           <span>BUILD &middot; LEARN &middot; SHIP</span>
         </div>
       </div>

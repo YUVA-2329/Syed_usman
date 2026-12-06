@@ -1,19 +1,26 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Syne, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { SmoothScrollProvider } from "@/components/providers/SmoothScrollProvider";
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+
+const syne = Syne({
+  variable: "--font-syne",
+  subsets: ["latin"],
+  weight: ["600", "700", "800"],
+});
+
+const jakartaSans = Plus_Jakarta_Sans({
+  variable: "--font-jakarta-sans",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const jetbrainsMono = JetBrains_Mono({
+  variable: "--font-jetbrains-mono",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "Yuva Kishore",
+  title: "SYED USMAN",
   description:
     "Second-year Computer Science student at REVA University. Learning fundamentals. Building real things.",
   metadataBase: new URL("http://localhost:3000"),
@@ -25,7 +32,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${syne.variable} ${jakartaSans.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="relative min-h-full bg-background text-foreground grain">
         <SmoothScrollProvider>{children}</SmoothScrollProvider>

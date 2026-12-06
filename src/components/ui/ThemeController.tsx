@@ -5,7 +5,7 @@ import { useEffect } from "react";
 export function ThemeController() {
   useEffect(() => {
     let keysTyped = "";
-    const targetWord = "yuva";
+    const targetWord = "usman";
 
     const handleKeyDown = (e: KeyboardEvent) => {
       keysTyped += e.key.toLowerCase();

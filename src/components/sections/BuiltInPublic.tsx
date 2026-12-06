@@ -5,7 +5,7 @@ import { AnimatedItem, AnimatedSection } from "@/components/ui/AnimatedSection";
 import { MagicBento, BentoItem } from "@/components/ui/MagicBento";
 
 const moreExperiments = [
-  { name: "SPARK-PRO", desc: "Experiment repository", tech: "TypeScript", github: "https://github.com/YUVA-2329/SPARK-PRO", colSpan: 2 },
+  { name: "LEETCODE-SOLUTIONS", desc: "DSA & LeetCode problem solutions", tech: "C++ / Java", github: "https://github.com/syedussi100-lab/Leetcode-Solutions", colSpan: 2 },
   { name: "CLINICSASHA", desc: "Experiment repository", tech: "TypeScript", github: "https://github.com/YUVA-2329/CLINICSASHA" },
   { name: "MANIPAL", desc: "Experiment repository", tech: "TypeScript", github: "https://github.com/YUVA-2329/MANIPAL" },
   { name: "INFIYNIX", desc: "Experiment repository", tech: "TypeScript", github: "https://github.com/YUVA-2329/INFIYNIX" },
@@ -31,7 +31,7 @@ export function BuiltInPublic() {
             <EyebrowBadge>06</EyebrowBadge>
           </AnimatedItem>
           <AnimatedItem>
-            <h2 className="font-sans text-4xl font-semibold leading-[0.98] tracking-tighter text-foreground md:text-6xl">
+            <h2 className="font-display text-4xl font-semibold leading-[0.98] tracking-tighter text-foreground md:text-6xl">
               BUILT IN<br />
               <span className="text-accent">PUBLIC.</span>
             </h2>
